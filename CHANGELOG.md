@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.4f ]
+
+**⬩ deps**
+
+- bump version to 3.3.0 across all files
+
+---
+
 ## [ v0.0.4a ]
 
 ---
