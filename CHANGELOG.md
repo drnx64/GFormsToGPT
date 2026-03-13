@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.4 ]
+
+**⬩ bug fixes**
+
+- added specific svg-based selector for chatgpt submit button
+
+---
+
 ## [ v0.0.3a ]
 
 ---
