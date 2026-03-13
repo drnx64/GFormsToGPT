@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.5d ]
+
+**⬩ refactor**
+
+- implement dynamic versioning from manifest.json
+
+---
+
 ## [ v0.0.4f ]
 
 **⬩ deps**
