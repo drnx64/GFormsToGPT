@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.2 ]
+
+**⬩ refactor**
+
+- move extension files to root and sync repository
+
+---
+
 ## [ v0.0.1d ]
 
 ---
