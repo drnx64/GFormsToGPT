@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.7 ]
+
+**⬩ bug fixes**
+
+- add delay to chatgpt, fix claude auto-submit/repeats, and fix gemini pre-filling
+
+---
+
 ## [ v0.0.6e ]
 
 ---
