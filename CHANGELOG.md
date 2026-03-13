@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.3 ]
+
+**⬩ bug fixes**
+
+- corrected update checker logic and optimized chatgpt prompt for letter-only answers
+
+---
+
 ## [ v0.0.2e ]
 
 ---
