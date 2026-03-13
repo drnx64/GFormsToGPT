@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.6 ]
+
+**⬩ bug fixes**
+
+- add safety checks for sender.tab, handle tab update errors, and fix .length undefined errors
+
+---
+
 ## [ v0.0.5d ]
 
 **⬩ refactor**
