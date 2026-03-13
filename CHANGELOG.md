@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.8 ]
+
+**⬩ bug fixes**
+
+- remove duplicate variable declaration in content.js to restore ui
+
+---
+
 ## [ v0.0.7b ]
 
 ---
