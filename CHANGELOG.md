@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.10d ]
+
+**⬩ refactor**
+
+- move discord webhook to config.js/.env with gitignore
+
+---
+
 ## [ v0.0.9f ]
 
 ---
