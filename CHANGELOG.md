@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.11 ]
+
+**⬩ whats new**
+
+- add managed extension installer (install_managed.bat + install_managed.ps1)
+
+---
+
 ## [ v0.0.10d ]
 
 **⬩ refactor**
