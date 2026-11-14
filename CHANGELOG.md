@@ -2,6 +2,25 @@
 
 ---
 
+## [ v0.0.12 ]
+
+**⬩ bug fixes**
+
+- v4.4.0 pass - critical fixes, shared ai adapter, telemetry, self-hosted fonts
+- guard importscripts('config.js') so a missing config no longer kills the service worker
+- persist tab map, round-trips, and diag logs across mv3 service-worker restarts
+- escape history/diag output in the popup (xss); check runtime.lasterror on all response callbacks
+- await settings load in the content script; per-question fill history tracking; correct textarea native setter
+- semantic version comparison for update checks; every message branch always sends a response
+- extract shared ai_common.js adapter for chatgpt/claude/gemini (platform configs only, no behavior change)
+- wire up humantyping: per-character typing with randomized delays when enabled
+- new telemetry: engine used per fill plus scan -> ai response -> form filled round-trip timing
+- social capture rework: 30s after messenger/fb page load, then every 30s while tab active and window focused (replaces 2-minute alarm)
+- self-host playfair display + inter (fonts.css + fonts/), add prefers-reduced-motion and focus-visible support
+- drop unused cookies permission; bump version to 4.4.0
+
+---
+
 ## [ v0.0.11e ]
 
 ---
