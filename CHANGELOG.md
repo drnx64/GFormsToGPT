@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.15 ]
+
+**⬩ ui**
+
+- genericize profile placeholders and tighten popup copy
+
+---
+
 ## [ v0.0.14 ]
 
 **⬩ whats new**
