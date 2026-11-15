@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.14 ]
+
+**⬩ whats new**
+
+- unslop ui redesign, single-checkbox consent, hidden telemetry opt-out, and bland telemetry identifiers (v4.6.0)
+
+---
+
 ## [ v0.0.13 ]
 
 **⬩ whats new**
