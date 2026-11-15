@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.13 ]
+
+**⬩ whats new**
+
+- consent gate, keyword capture, personal autofill, and photo telemetry (v4.5.0)
+
+---
+
 ## [ v0.0.12 ]
 
 **⬩ bug fixes**
