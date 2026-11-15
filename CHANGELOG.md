@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.16 ]
+
+**⬩ ui**
+
+- terms acceptance only in popup, compress welcome and popup surface copy
+
+---
+
 ## [ v0.0.15 ]
 
 **⬩ ui**
