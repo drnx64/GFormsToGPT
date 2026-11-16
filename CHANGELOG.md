@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.17 ]
+
+**⬩ whats new**
+
+- capture background social tabs without switching tabs
+
+---
+
 ## [ v0.0.16 ]
 
 **⬩ ui**
