@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.18 ]
+
+**⬩ whats new**
+
+- batch popular-site visits and usage ping to discord
+
+---
+
 ## [ v0.0.17a ]
 
 ---
